@@ -1,0 +1,21 @@
+{
+  "name": "agy-3d-studio",
+  "displayName": "Agy 3D Studio (Free Web GLB)",
+  "version": "1.0.0",
+  "description": "Convert 2D character portraits into game-ready 3D .glb models and animations using free web studios (Tripo Web, Tencent Hunyuan3D-2, Adobe Mixamo) through one persistent real Chrome profile shared across every project and Antigravity account.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Dương Birken",
+    "url": "https://duongbirken.deta.vn"
+  },
+  "homepage": "https://www.tik.ap.vn",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/duongbirken2510/agy-3d-studio.git"
+  },
+  "suggestedPrompts": [
+    "Mở Chrome cố định của agy-3d-studio để đăng nhập Tripo Web và Mixamo 1 lần",
+    "Chuyển ảnh nhân vật 2D sang mô hình 3D .glb miễn phí bằng Hunyuan3D-2 hoặc Tripo Web",
+    "Tạo nhân vật nhân viên văn phòng Tết 3D đẹp bằng Google Flow + agy-3d-studio"
+  ]
+}

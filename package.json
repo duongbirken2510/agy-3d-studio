@@ -1,0 +1,20 @@
+{
+  "name": "agy-3d-studio",
+  "version": "1.0.0",
+  "description": "Antigravity plugin for free web 3D character creation (Tripo Web, Tencent Hunyuan3D-2, Adobe Mixamo) using a single persistent Chrome profile MCP server across all projects.",
+  "type": "module",
+  "main": "src/mcp-server.mjs",
+  "scripts": {
+    "start": "node src/mcp-server.mjs",
+    "install:plugin": "node scripts/install.mjs",
+    "test:mcp": "node scripts/smoke-test-mcp.mjs"
+  },
+  "author": "Duong Birken",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "playwright-core": "^1.52.0"
+  }
+}
